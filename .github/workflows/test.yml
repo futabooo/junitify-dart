@@ -13,9 +13,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # 3.8: pubspec.yaml の SDK 下限（後方互換性の確認用）
+        # 3.11: pubspec.yaml の SDK 下限（後方互換性の確認用）
         # 3.14: 開発で使用している最新 stable
-        sdk: ['3.8', '3.14']
+        sdk: ['3.11', '3.14']
     permissions:
       contents: read
     steps:
