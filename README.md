@@ -40,7 +40,7 @@ junitify --version
 
 ## Requirements
 
-- Dart SDK 3.8 or later
+- Dart SDK 3.11 or later
 
 ## License
 
