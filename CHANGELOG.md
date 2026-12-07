@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.0](https://github.com/futabooo/junitify-dart/compare/0.1.3...0.2.0) - 2026-12-07
+
+**Note:** The minimum Dart SDK version is now 3.11 (required by xml 7).
+
+- chore(deps): update dart-lang/setup-dart action to v1.8.2 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/33
+- chore(deps): update actions/create-github-app-token action to v3.4.0 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/34
+- fix(deps): update dependency xml to v7 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/36
+
 ## [0.1.3](https://github.com/futabooo/junitify-dart/compare/0.1.2...0.1.3) - 2026-11-16
 
 - chore(renovate): renovate.json を renovate-config の preset を extends する形に揃える by @futabooo in https://github.com/futabooo/junitify-dart/pull/21
