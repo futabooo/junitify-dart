@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.1](https://github.com/futabooo/junitify-dart/compare/0.2.0...0.2.1) - 2027-01-01
+
+- chore(deps): update dart docker tag to v3.14.2 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/37
+- chore(deps): update softprops/action-gh-release action to v3.0.5 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/38
+- chore(deps): update dart docker tag to v3.14.3 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/40
+- chore(deps): update softprops/action-gh-release action to v3.0.6 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/41
+- chore(deps): update dart-lang/setup-dart action to v1.9.0 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/42
+- chore(deps): update dart docker tag to v3.14.4 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/43
+- chore(deps): update songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/44
+- chore(deps): update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/45
+- chore(deps): update softprops/action-gh-release action to v3.1.0 by @renovate[bot] in https://github.com/futabooo/junitify-dart/pull/46
+
 ## [0.2.0](https://github.com/futabooo/junitify-dart/compare/0.1.3...0.2.0) - 2026-12-07
 
 **Note:** The minimum Dart SDK version is now 3.11 (required by xml 7).
